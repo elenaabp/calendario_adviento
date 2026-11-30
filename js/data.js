@@ -177,12 +177,25 @@ window.ADV_DATA = {
       voucherFooter: 'UN SOLO DESEO · UNA SOLA OPORTUNIDAD'
     },
     {
-      day: 24, type: 'finaleSecret', icon: '🌷', label: 'El último regalito…', title: '',
-      intro: 'Un último detallito para cerrar diciembre. O eso parece…',
-      flowers: ['rose', 'tulip', 'lily', 'daisy', 'violet', 'sunflower', 'rose'],
-      catMemePhoto: 'assets/gatito.jpg', // PON AQUÍ EL MEME VUESTRO EXACTO
+      day: 24,
+      type: 'finaleSecret',
+      icon: '🎵',
+      label: 'El último regalito…',
+      title: 'Una canción... ¿y el último regalito?',
+      intro: 'Antes de despedir diciembre, hay una cancioncita que quiero enseñarte. ♡',
+
+      // PERSONALIZAR LA CANCIÓN
+      song: 'duele (menos)',
+      artist: 'Miriam Rodríguez',
+      songNote: 'Cuando escucho esta canción, me vienen a la mente todas esas personas con la que la vida me duele menos. ♡',
+      spotifyUrl: 'https://open.spotify.com/intl-es/track/2cDkYhvF3DV08WwkwdG2kT?si=003e2ecffb104a37',
+
+      // MEME DEL GATITO
+      catMemePhoto: 'assets/gatito.jpg',
       catMemeCaption: '¿De verdad pensabas que ya se habían acabado los regalitos?',
-      finalLetter: 'Te dejo una última florecita… aunque quizá el dinosaurio esté escondiendo algo más. ♡'
+
+      // DEDICATORIA
+      finalLetter: 'Te dejo una última florecita… 🌻 aunque quizá el dinosaurio esté escondiendo algo más. ♡'
     }
   ],
   secretDay: {

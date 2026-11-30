@@ -1,0 +1,30 @@
+/* Día 24: canción, caja sorpresa y revelación. No altera las demás casillas. */
+.adv24-music-card{max-width:530px;margin:12px auto 23px;padding:27px 20px 21px;text-align:center;border:1px solid #e8cfd5;border-radius:22px;background:linear-gradient(140deg,#fff1f4,#f8f6e8)}
+.adv24-record{position:relative;width:118px;height:118px;margin:0 auto 21px;border-radius:50%;background:repeating-radial-gradient(circle,#253e3b 0 3px,#374c46 4px 5px,#1b2927 6px 9px);display:grid;place-items:center;box-shadow:0 12px 30px #233c3460;animation:adv24spin 12s linear infinite}
+.adv24-record::before{content:"";position:absolute;inset:30px;background:#dca8b7;border-radius:50%;border:5px solid #f4dce4}
+.adv24-record span{position:relative;z-index:1;font-size:26px;color:#8b3c58}
+.adv24-song-title{font:650 clamp(25px,5vw,36px)/1.2 var(--serif,Georgia,serif);color:var(--ink,#294b42);margin:14px 0 5px;text-align:center}
+.adv24-artist{font-size:13px;font-weight:650;color:#916579;margin:4px 0 18px}
+.adv24-song-note{font-size:15px;line-height:1.75;color:#527365;margin:0}
+.adv24-next{display:block;margin:10px auto}
+.adv24-gift{position:relative;display:block;width:220px;height:220px;margin:20px auto 16px;border:0;background:radial-gradient(circle,#fff6e8 0,#f8e4ed 53%,transparent 73%);cursor:pointer;isolation:isolate}
+.adv24-box,.adv24-lid,.adv24-bow,.adv24-glow{position:absolute;display:block;transition:transform 1s cubic-bezier(.15,.83,.3,1),opacity .7s ease}
+.adv24-box{width:128px;height:111px;bottom:30px;left:46px;border-radius:6px 6px 14px 14px;background:linear-gradient(90deg,#d58a9c 0 36%,#f2c0c8 36% 65%,#d58a9c 65%);box-shadow:inset 0 -7px #b9788b,0 12px 25px #51374630}
+.adv24-box::after{content:"";position:absolute;left:calc(50% - 13px);width:26px;height:100%;background:#fff5cb;box-shadow:inset 0 0 9px #edcf90}
+.adv24-lid{z-index:3;left:35px;bottom:130px;width:150px;height:34px;border-radius:6px;background:linear-gradient(90deg,#b96e88 0 42%,#ffe8ae 42% 59%,#b96e88 59%);box-shadow:0 5px 11px #8f53714a}
+.adv24-bow{z-index:4;left:92px;bottom:159px;color:#a55372;font-size:39px;line-height:1;text-shadow:0 2px #fff3cc}
+.adv24-glow{z-index:0;left:28px;right:28px;bottom:103px;text-align:center;color:#e8bc78;font-size:31px;opacity:0}
+.adv24-gift:focus-visible{outline:3px solid #a95369;border-radius:20px}
+.adv24-gift:hover:not(:disabled) .adv24-lid{transform:translateY(-8px) rotate(-2deg)}
+.adv24-gift.is-opening .adv24-lid{transform:translate(-5px,-108px) rotate(-20deg);opacity:0}
+.adv24-gift.is-opening .adv24-bow{transform:translate(24px,-115px) rotate(37deg);opacity:0}
+.adv24-gift.is-opening .adv24-box{transform:translateY(17px) scale(.93);opacity:.5}
+.adv24-gift.is-opening .adv24-glow{opacity:1;transform:translateY(-27px) scale(1.3)}
+.adv24-reveal{animation:adv24appear .75s both;text-align:center}
+.adv24-reveal-icon{display:block;font-size:44px;margin:10px auto 20px}
+.adv24-date-hint{max-width:475px;margin:15px auto 12px;padding:14px 18px;border:1px dashed #c99bad;border-radius:14px;background:#fff2f5;color:#75465d;font-size:13px;text-align:center}
+.adv24-relisten{margin:18px auto 8px;font-size:13px;color:#80536d;text-align:center}
+@keyframes adv24spin{to{transform:rotate(360deg)}}
+@keyframes adv24appear{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.adv24-record{animation:none}.adv24-reveal{animation:none}.adv24-gift,.adv24-gift *{transition:none!important}}
+@media(max-width:480px){.adv24-music-card{padding:21px 14px}.adv24-gift{width:200px;height:220px}}

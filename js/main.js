@@ -71,12 +71,20 @@
   }
   function showDay(num) {
     var isSecret = num === 25;
-    var day = isSecret ? data.secretDay : data.days.find(function (d) {
-      return d.day === num;
-    });
+    var day = isSecret
+      ? data.secretDay
+      : data.days.find(function (d) {
+          return d.day === num;
+        });
     if (!day) return;
-    if (isSecret && !storage.read("completedGames", []).includes(24)) {
+    if (isSecret && !storage.read("final24SequenceFinished", false)) {
       toast("Esa casita está escondida… ¡todavía queda algo por descubrir! 🦕");
+      return;
+    }
+    if (isSecret && !calendar.access().available(25)) {
+      toast(
+        "¡La casita ya está descubierta, pero se abre el 25 de diciembre! 🦕",
+      );
       return;
     }
     if (!isSecret && !calendar.access().available(num)) {
@@ -166,9 +174,11 @@
     document
       .getElementById("nextGiftButton")
       .addEventListener("click", openNext);
-    document.getElementById("secretGiftButton").addEventListener("click", function () {
-      showDay(25);
-    });
+    document
+      .getElementById("secretGiftButton")
+      .addEventListener("click", function () {
+        showDay(25);
+      });
     document
       .getElementById("vouchersButton")
       .addEventListener("click", vouchers);
@@ -199,6 +209,7 @@
   }
   window.ADVApp = {
     showDay: showDay,
+    closeDialog: closeModal,
     showVouchers: vouchers,
     toast: toast,
     celebrate: celebrate,

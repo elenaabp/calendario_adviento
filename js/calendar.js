@@ -19,12 +19,12 @@
     });
     return result;
   }
-  function available(day) { //FUNCION APERTURA CAJITAS
+  function available(day) {
+    //FUNCION APERTURA CAJITAS
     if (preview) return true;
     var t = spainDate(),
       year = Number(data.settings.year);
     return t.year > year || (t.year === year && t.month === 12 && t.day >= day);
-
   }
   function daysToStart() {
     var t = spainDate();
@@ -101,7 +101,31 @@
           ? "Ya queda poquito para el final..."
           : "Cada casita guarda un pedacito de cariño.";
     var secret = document.getElementById("secretUnlock");
-    if (secret) secret.hidden = !store.read("completedGames", []).includes(24);
+    if (secret) {
+      var secretVisible = store.read("final24SequenceFinished", false);
+      var secretAvailable = available(25);
+      secret.hidden = !secretVisible;
+      if (secretVisible) {
+        var secretButton = document.getElementById("secretGiftButton");
+        var secretCaption = secret.querySelector("p");
+        if (secretButton) {
+          secretButton.disabled = !secretAvailable;
+          secretButton.textContent = secretAvailable
+            ? "¡Abrir regalito del 25! ♡"
+            : "🔒 Se abre el 25 de diciembre";
+          secretButton.setAttribute(
+            "aria-label",
+            secretAvailable
+              ? "Abrir el regalo secreto del 25 de diciembre"
+              : "Regalo secreto bloqueado hasta el 25 de diciembre",
+          );
+        }
+        if (secretCaption)
+          secretCaption.textContent = secretAvailable
+            ? "¡Ha llegado el 25! Tu último regalito ya te está esperando."
+            : "¡Hay una sorpresa más! Pero no se abre hasta el 25 de diciembre.";
+      }
+    }
     document.getElementById("calendarMessage").textContent = statusText();
   }
   window.ADVCalendar = {
