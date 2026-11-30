@@ -3,7 +3,7 @@
   Todo lo que quieras dedicarle se cambia aquí. No necesitas tocar
   el HTML, CSS ni los minijuegos.
   Busca PERSONALIZAR para encontrar datos que debes completar.
-  Para probar todo el calendario: abre index.htmlc
+  Para probar todo el calendario: abre index.html?preview=1
 ================================================================ */
 window.ADV_DATA = {
   settings: {
@@ -152,19 +152,18 @@ window.ADV_DATA = {
       ] 
     },
     {
-      day: 20, type: 'music', icon: '🎧', label: 'Un regalo musical', title: 'Otra canción para ti',
-      intro: 'No podía faltar un poquito más de música en este diciembre.',
-      song: 'Otra canción nuestra', artist: 'Artista pendiente',
-      note: 'Aquí puedes escribir por qué te recuerda a ella.',
-      spotifyUrl: '' // PERSONALIZAR: enlace a la canción o playlist de Spotify
+      day: 20, type: 'music', icon: '🎧', label: 'Más musiquita', title: '¿Te sabes esta canción?',
+      intro: 'Originalmente es una cación de Taylor Swift.',
+      song: 'Guilty as Sin?', artist: 'Rachel Bochner',
+      note: 'Pero como otras mil que tiene es muy lesbian coded. Pues aquí está esa versión. 😌',
+      spotifyUrl: 'https://open.spotify.com/intl-es/track/6jFZUPAjQgRK2Sq0aE39jk?si=e9e05965b3144b82' // PERSONALIZAR: enlace a la canción o playlist de Spotify
     },
     {
-      day: 21, type: 'musicFact', icon: '🎵', label: 'Música y dinosaurios', title: 'Un dato jurásico y una canción',
-      intro: 'Antes de descubrir la canción de hoy, ¿me cuentas otro dato curioso sobre dinosaurios?',
-      factPrompt: '¡Sorpréndeme con otro dato sobre dinosaurios!',
-      song: 'Una canción para ti', artist: 'Artista pendiente',
-      note: '¡Gracias por compartir conmigo esas cosas que tanto te gustan!',
-      spotifyUrl: '' // PERSONALIZAR: enlace a la canción de Spotify
+      day: 21, type: 'voucher', icon: '🎟️', label: 'Vale por...', title: 'Una canción',
+      intro: 'Este me puede dar mucha vergüencita... pero ahora que he vuelto a tocar la guitarra.',
+      voucherId: 'puzzle-date', voucherTitle: 'Vale por una canción tocada por mí',
+      voucherIcon: '🧩', voucherDetails: 'Incluye: puedes pedirme alguna para que me la aprenda o una que ya sé.',
+      voucherFooter: 'CANJEABLE SIEMPRE QUE TENGA LA GUITARRA A MANO'
     },
     {
       day:22,type:'garden',icon:'🌼',label:'Jardín de flores',title:'Nuestro pequeño jardín',
@@ -178,10 +177,10 @@ window.ADV_DATA = {
       voucherFooter: 'UN SOLO DESEO · UNA SOLA OPORTUNIDAD'
     },
     {
-      day: 24, type: 'finaleSecret', icon: '🌷', label: 'El último regalito…', title: '¿Te creías que era el último regalito?',
+      day: 24, type: 'finaleSecret', icon: '🌷', label: 'El último regalito…', title: '',
       intro: 'Un último detallito para cerrar diciembre. O eso parece…',
       flowers: ['rose', 'tulip', 'lily', 'daisy', 'violet', 'sunflower', 'rose'],
-      catMemePhoto: 'assets/gatito-pensando.jpg', // PON AQUÍ EL MEME VUESTRO EXACTO
+      catMemePhoto: 'assets/gatito.jpg', // PON AQUÍ EL MEME VUESTRO EXACTO
       catMemeCaption: '¿De verdad pensabas que ya se habían acabado los regalitos?',
       finalLetter: 'Te dejo una última florecita… aunque quizá el dinosaurio esté escondiendo algo más. ♡'
     }
