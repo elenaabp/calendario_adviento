@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 480" role="img" aria-labelledby="t d"><title id="t">Dinosaurio navideño</title><desc id="d">Dinosaurio verde con bufanda rosa, mejillas coloreadas y una carta con corazón</desc>
+<ellipse cx="225" cy="454" rx="158" ry="21" fill="#183e32" opacity=".12"/>
+<path d="M106 309q-71 23-76 76 56-13 105-29" fill="#83b28d" stroke="#385d4a" stroke-width="6" stroke-linejoin="round"/>
+<path d="m129 279-23-26 36-11-13-32 39 7 7-30 31 21 24-30 15 47 24-20 8 52" fill="#6c9f75" stroke="#385d4a" stroke-width="5" stroke-linejoin="round"/>
+<path d="M119 276q13-53 93-68 91-10 120 53l8 102q-9 72-104 84-90 10-119-63Z" fill="#a3cfa7" stroke="#385d4a" stroke-width="7"/>
+<ellipse cx="225" cy="346" rx="66" ry="81" fill="#c6dfb5" opacity=".9"/>
+<path d="M149 414q-19 16-2 34 22 9 42-3l1-19M274 425l3 19q31 14 48-5 7-17-17-31" fill="#80b28b" stroke="#385d4a" stroke-width="7" stroke-linecap="round"/>
+<path d="M108 195q-12-106 76-139 112-29 174 42 36 45 25 94 24 30 5 62-19 24-62 25H159Q94 267 108 195Z" fill="#a3cfa7" stroke="#385d4a" stroke-width="7"/>
+<path d="M263 70q20-47 48-29l-1 32M190 51q-5-48 21-46l17 42" fill="#71a77f" stroke="#385d4a" stroke-width="7" stroke-linejoin="round"/>
+<path d="M338 181q25-9 43 13" stroke="#385d4a" stroke-width="6" stroke-linecap="round"/>
+<circle cx="199" cy="157" r="9" fill="#294637"/><circle cx="305" cy="155" r="9" fill="#294637"/><circle cx="201" cy="153" r="3" fill="white"/><circle cx="307" cy="151" r="3" fill="white"/>
+<ellipse cx="170" cy="191" rx="27" ry="15" fill="#f3a9b1" opacity=".8"/><ellipse cx="328" cy="191" rx="27" ry="15" fill="#f3a9b1" opacity=".8"/>
+<path d="M239 197q18 20 37-1" stroke="#385d4a" stroke-width="6" stroke-linecap="round" fill="none"/>
+<path d="M149 255q78 30 179-3l-6 40q-97 40-173 4Z" fill="#ef9fae" stroke="#80515a" stroke-width="6" stroke-linejoin="round"/>
+<path d="M299 286q34 47 26 102l-27-13-24-69" fill="#ef9fae" stroke="#80515a" stroke-width="6" stroke-linejoin="round"/>
+<path d="M132 330q-30 8-25 41 12 18 27 2l34-22M320 335q19-16 30 8 8 25-17 30l-18-7" fill="#a3cfa7" stroke="#385d4a" stroke-width="7" stroke-linecap="round"/>
+<g transform="rotate(-9 236 345)"><rect x="170" y="318" width="134" height="99" rx="9" fill="#fcf5e7" stroke="#8a625a" stroke-width="5"/><path d="m175 326 62 49 61-49" stroke="#e8b8b6" stroke-width="5" fill="none"/><path d="M226 352c-17-16-29 7 0 27 29-20 17-43 0-27Z" fill="#df8197"/></g>
+<path d="M107 124q-9-34 26-65 37-33 86-20" stroke="#d9ecd7" stroke-width="9" stroke-linecap="round" opacity=".6" fill="none"/>
+</svg>

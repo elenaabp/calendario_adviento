@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#27483f" />
+    <meta
+      name="description"
+      content="Un rincón de Navidad con 24 sorpresas, dinosaurios y mucho cariño."
+    />
+    <meta property="og:title" content="24 días contigo 🦕" />
+    <meta
+      property="og:description"
+      content="He hecho este pequeño mundo solo para ti."
+    />
+    <title>24 días contigo · Un Adviento diferente</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <script defer src="js/data.js"></script>
+    <script defer src="js/storage.js"></script>
+    <script defer src="js/games.js"></script>
+    <script defer src="js/ascii-art.js"></script>
+    <script defer src="js/starry-night.js"></script>
+    <script defer src="js/special-days.js"></script>
+    <script defer src="js/experiences.js"></script>
+    <script defer src="js/calendar.js"></script>
+    <script defer src="js/main.js"></script>
+  </head>
+  <body>
+    <a href="#calendario" class="skip-link">Saltar al calendario</a>
+    <div class="ambient-snow" id="snow" aria-hidden="true"></div>
+    <div class="site-wrap" id="inicio">
+      <header class="topbar">
+        <a href="#inicio" class="brand" aria-label="Volver al inicio"
+          ><span class="brand-mark">✳</span
+          ><span>un diciembre <b>contigo.</b></span></a
+        >
+        <div class="topbar-actions">
+          <span class="topbar-date" id="topYear">Diciembre · 2026</span>
+          <button
+            class="sound-btn icon-btn"
+            id="soundToggle"
+            aria-label="Activar sonidos"
+            title="Activar o desactivar sonidos"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+            >
+              <path d="M11 5 6 9H3v6h3l5 4V5Z" />
+              <path
+                class="sound-waves"
+                d="M15 9a4 4 0 0 1 0 6M18 6a8 8 0 0 1 0 12"
+              />
+              <path class="sound-muted" d="m16 9 5 6m0-6-5 6" />
+            </svg>
+          </button>
+          <button class="topbar-vouchers" id="vouchersButton" type="button">
+            Mis vales <span aria-hidden="true">↗</span>
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero" aria-labelledby="heroTitle">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span class="eyebrow-star">✦</span> UN REGALITO CADA DÍA
+              <span class="eyebrow-star">✦</span>
+            </p>
+            <h1 id="heroTitle">
+              Un diciembre<br />un poquito más<br /><em>bonito contigo.</em>
+            </h1>
+            <p class="hero-description" id="heroDescription">
+              He preparado 24 regalitos y espero que te gusten mucho. ♡
+            </p>
+            <div class="hero-cta">
+              <button type="button" class="btn btn-primary" id="nextGiftButton">
+                <span aria-hidden="true">🎁</span> Descubrir mi sorpresa
+                <span class="btn-arrow" aria-hidden="true">↗</span>
+              </button>
+              <a class="btn btn-text" href="#calendario"
+                >Ver calendario <span aria-hidden="true">↓</span></a
+              >
+            </div>
+            
+          </div>
+          <div
+            class="hero-art"
+            aria-label="Ilustración de un pequeño pueblo de Navidad con un dinosaurio entre regalos"
+          >
+            <div class="art-frame">
+              <span class="art-sparkle art-sparkle-a" aria-hidden="true"
+                >✧</span
+              >
+              <span class="art-sparkle art-sparkle-b" aria-hidden="true"
+                >✦</span
+              >
+              <span class="art-sparkle art-sparkle-c" aria-hidden="true"
+                >✧</span
+              >
+              <img
+                class="village-art"
+                src="assets/pueblo-navideno.svg"
+                alt="Pueblo navideño nevado, con casitas iluminadas y pinos"
+                loading="eager"
+              />
+              <img
+                class="mascot-art"
+                src="assets/dino.svg"
+                alt="Dinosaurio verde con bufanda rosa y una carta"
+                loading="eager"
+              />
+              <div class="mascot-bubble">
+                ¡Holiii! <span aria-hidden="true">♡</span>
+              </div>
+            </div>
+            <div class="art-caption">
+              <span>DE UN FANTASMITA</span><span>♥</span
+              ><span>PARA UN DINO</span>
+            </div>
+          </div>
+        </section>
+
+        <div class="ribbon" aria-hidden="true">
+          <span>✳</span><span>24 días</span><span>✳</span
+          ><span>24 sorpresas</span><span>✳</span
+          ><span>un montón de cariño</span><span>✳</span>
+        </div>
+
+        <section
+          class="calendar-section"
+          id="calendario"
+          aria-labelledby="calendarTitle"
+        >
+          <div class="calendar-head">
+            <div class="calendar-heading">
+              <p class="eyebrow eyebrow-dark">EL RINCÓN DE LOS REGALITOS</p>
+              <h2 id="calendarTitle">Tu pequeño <em>calendario.</em></h2>
+              <p>
+                Una ventanita al día. No vale hacer trampas, que el dinosaurio
+                vigila. 🦕
+              </p>
+            </div>
+            <div class="progress-card">
+              <div class="progress-label">
+                <span>SORPRESAS DESCUBIERTAS</span
+                ><strong id="progressCount">0 de 24</strong>
+              </div>
+              <div
+                class="progress-track"
+                id="progressTrack"
+                role="progressbar"
+                aria-label="Sorpresas descubiertas"
+                aria-valuemin="0"
+                aria-valuemax="24"
+                aria-valuenow="0"
+              >
+                <div class="progress-fill" id="progressFill"></div>
+              </div>
+              <p id="progressNote">La aventura acaba de empezar ✨</p>
+            </div>
+          </div>
+          <div class="preview-banner" id="previewBanner" hidden>
+            <span>🛠️</span>
+            <p>
+              <strong>Modo prueba activado.</strong> Puedes entrar en los 24
+              días, incluso antes de diciembre. Para compartirla, usa el enlace
+              sin <code>?preview=1</code>.
+            </p>
+          </div>
+          <div class="calendar-legend">
+            <span><i class="dot dot-today"></i> Disponible</span
+            ><span><i class="dot dot-seen"></i> Descubierta</span
+            ><span><i class="dot dot-locked"></i> Por llegar</span>
+          </div>
+          <div
+            class="calendar-grid"
+            id="calendarGrid"
+            aria-label="Casillas del calendario de Adviento"
+          ></div>
+          <div class="secret-unlock" id="secretUnlock" hidden>
+            <span class="secret-unlock-icon" aria-hidden="true">🦕 ✨ 🌷</span>
+            <div><strong>¿Pensabas que habíamos terminado?</strong><p>Hay una casita secreta que estaba esperando por ti.</p></div>
+            <button type="button" class="content-button" id="secretGiftButton">Abrir casita secreta ♡</button>
+          </div>
+          <div class="dino-reminder">
+            <img src="assets/dino.svg" alt="" loading="lazy" />
+            <p id="calendarMessage">
+              Psss... las mejores sorpresas se abren sin prisas. <span>♡</span>
+            </p>
+          </div>
+        </section>
+
+        <section class="outro" aria-label="Dedicatoria">
+          <span class="outro-star">✧</span>
+          <p>Las cosas más bonitas no siempre vienen envueltas.</p>
+          <span>Solo hace falta un poquito de ilusión. ♡</span>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>HECHO CON HTML, CSS, JS Y MUCHO CARIÑO</span
+        ><span>© <span id="footerYear">2026</span> · PARA TI ♡</span>
+      </footer>
+    </div>
+
+    <dialog
+      id="surpriseDialog"
+      class="surprise-dialog"
+      aria-labelledby="dialogTitle"
+    >
+      <div class="dialog-frame">
+        <div class="dialog-top">
+          <span id="dialogEyebrow">DÍA 01 · UNA SORPRESA PARA TI</span
+          ><button
+            type="button"
+            class="dialog-close icon-btn"
+            id="closeDialog"
+            aria-label="Cerrar la sorpresa"
+          >
+            ✕
+          </button>
+        </div>
+        <div id="dialogContent" class="dialog-content"></div>
+        <div class="dialog-footer">
+          <span>para ti, con cariño</span><span aria-hidden="true">✳ ♡ ✳</span>
+        </div>
+      </div>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <div class="confetti-layer" id="confetti" aria-hidden="true"></div>
+  </body>
+</html>
